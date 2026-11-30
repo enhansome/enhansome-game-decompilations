@@ -24,7 +24,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 * [Battle City](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Battle%20City) ⭐ 315 | 🐛 0 | 🌐 Assembly | 📅 2026-11-02
 * [Donkey Kong](https://github.com/RussianManSMWC/Donkey-Kong-NES-Disassembly) ⭐ 30 | 🐛 0 | 🌐 Assembly | 📅 2024-04-19
 * [Dr. Mario](https://github.com/Nostaljipi/dr-mario-disassembly) ⭐ 23 | 🐛 0 | 🌐 Assembly | 📅 2021-11-27
-* [⚠️ Battle City (Browser reimplementation)](https://github.com/vgrichina/battlecity) ⭐ 14 | 🐛 1 | 🌐 JavaScript | 📅 2026-05-07
+* [⚠️ Battle City (Browser reimplementation)](https://github.com/vgrichina/battlecity) ⭐ 15 | 🐛 1 | 🌐 JavaScript | 📅 2026-05-07
 * [Earthbound Beginnings](https://github.com/GrasonHumphrey/Earthbound-Zero-Decomp) ⭐ 8 | 🐛 0 | 🌐 HTML | 📅 2025-09-24
 * [Super Mario Bros.](https://github.com/oliveryasuna/smb-recomp) ⭐ 4 | 🐛 0 | 🌐 Assembly | 📅 2026-04-12
 
@@ -34,21 +34,21 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## GameBoy
 
-* [Pokémon Red](https://github.com/pret/pokered) ⭐ 5,049 | 🐛 22 | 🌐 Assembly | 📅 2026-11-24
+* [Pokémon Red](https://github.com/pret/pokered) ⭐ 5,051 | 🐛 22 | 🌐 Assembly | 📅 2026-11-24
 * [Pokémon Yellow](https://github.com/pret/pokeyellow) ⭐ 907 | 🐛 2 | 🌐 Assembly | 📅 2026-11-01
 * [Pokémon Gold (SpaceWorld Demo)](https://github.com/pret/pokegold-spaceworld) ⭐ 403 | 🐛 3 | 🌐 Assembly | 📅 2026-11-16
 
 ## SNES / Super Famicom
 
-* [Earthbound](https://github.com/Herringway/ebsrc) ⭐ 188 | 🐛 12 | 🌐 Assembly | 📅 2026-11-28
+* [Earthbound](https://github.com/Herringway/ebsrc) ⭐ 188 | 🐛 12 | 🌐 Assembly | 📅 2026-11-29
 * [Donkey Kong Country 2](https://github.com/p4plus2/DKC2-disassembly) ⭐ 77 | 🐛 1 | 🌐 Assembly | 📅 2024-08-09
 * [Donkey Kong Country 1](https://github.com/Yoshifanatic1/Donkey-Kong-Country-1-Disassembly) ⭐ 30 | 🐛 0 | 🌐 Assembly | 📅 2021-11-21
 * [Donkey Kong Country 3](https://github.com/Yoshifanatic1/Donkey-Kong-Country-3-Disassembly) ⭐ 22 | 🐛 0 | 🌐 Assembly | 📅 2021-09-30
 
 ## Gameboy Colour
 
-* [Pokémon Crystal](https://github.com/pret/pokecrystal) ⭐ 2,558 | 🐛 59 | 🌐 Assembly | 📅 2026-11-26
-* [Pokémon Gold](https://github.com/pret/pokegold) ⭐ 742 | 🐛 6 | 🌐 Assembly | 📅 2026-11-16
+* [Pokémon Crystal](https://github.com/pret/pokecrystal) ⭐ 2,561 | 🐛 60 | 🌐 Assembly | 📅 2026-11-26
+* [Pokémon Gold](https://github.com/pret/pokegold) ⭐ 742 | 🐛 5 | 🌐 Assembly | 📅 2026-11-29
 * [Pokémon TCG 1](https://github.com/pret/poketcg) ⭐ 334 | 🐛 8 | 🌐 Assembly | 📅 2026-10-30
 * [Pokémon Pinball](https://github.com/pret/pokepinball) ⭐ 207 | 🐛 4 | 🌐 Assembly | 📅 2026-10-30
 * [Pokémon TCG 2](https://github.com/pret/poketcg2) ⭐ 98 | 🐛 11 | 🌐 Assembly | 📅 2026-10-31
@@ -57,11 +57,11 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## Nintendo 64
 
-* [Super Mario 64](https://github.com/n64decomp/sm64) ⭐ 8,993 | 🐛 29 | 🌐 C | 📅 2024-02-04
-* [The Legend of Zelda: Majora's Mask (Native Port)](https://github.com/Zelda64Recomp/Zelda64Recomp) ⭐ 7,782 | 🐛 146 | 🌐 C | 📅 2026-09-25
-* [The Legend of Zelda: Ocarina of Time](https://github.com/zeldaret/oot) ⭐ 5,810 | 🐛 75 | 🌐 C | 📅 2026-11-24
-* [The Legend of Zelda: Majora's Mask](https://github.com/zeldaret/mm) ⭐ 1,802 | 🐛 11 | 🌐 C | 📅 2026-11-27
-* [Paper Mario](https://github.com/pmret/papermario) ⭐ 1,635 | 🐛 35 | 🌐 C | 📅 2026-10-23
+* [Super Mario 64](https://github.com/n64decomp/sm64) ⭐ 8,996 | 🐛 29 | 🌐 C | 📅 2024-02-04
+* [The Legend of Zelda: Majora's Mask (Native Port)](https://github.com/Zelda64Recomp/Zelda64Recomp) ⭐ 7,781 | 🐛 146 | 🌐 C | 📅 2026-09-25
+* [The Legend of Zelda: Ocarina of Time](https://github.com/zeldaret/oot) ⭐ 5,814 | 🐛 75 | 🌐 C | 📅 2026-11-24
+* [The Legend of Zelda: Majora's Mask](https://github.com/zeldaret/mm) ⭐ 1,803 | 🐛 11 | 🌐 C | 📅 2026-11-27
+* [Paper Mario](https://github.com/pmret/papermario) ⭐ 1,636 | 🐛 35 | 🌐 C | 📅 2026-10-23
 * [Mario Kart 64](https://github.com/n64decomp/mk64) ⭐ 1,321 | 🐛 37 | 🌐 C | 📅 2026-08-16
 * [Diddy Kong Racing](https://github.com/davidsm64/diddy-kong-racing) ⭐ 427 | 🐛 4 | 🌐 C | 📅 2026-10-01
 * [Star Fox 64](https://github.com/sonicdcer/sf64) ⭐ 358 | 🐛 0 | 🌐 C | 📅 2026-11-17
@@ -71,7 +71,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 * [Doom 64](https://github.com/Erick194/DOOM64-RE) ⭐ 239 | 🐛 2 | 🌐 C | 📅 2026-11-27
 * [Kirby 64: The Crystal Shards](https://github.com/kirby64ret/kirby64) ⭐ 237 | 🐛 2 | 🌐 C | 📅 2026-10-30
 * [Harvest Moon 64](https://github.com/harvestwhisperer/hm64-decomp) ⭐ 224 | 🐛 3 | 🌐 C | 📅 2026-10-14
-* [Dinosaur Planet](https://github.com/zestydevy/dinosaur-planet) ⭐ 217 | 🐛 0 | 🌐 C | 📅 2026-11-26
+* [Dinosaur Planet](https://github.com/zestydevy/dinosaur-planet) ⭐ 217 | 🐛 0 | 🌐 C | 📅 2026-11-29
 * [Pokémon Stadium](https://github.com/pret/pokestadium) ⭐ 217 | 🐛 6 | 🌐 C | 📅 2026-10-03
 * [Snowboard Kids 2](https://github.com/cdlewis/snowboardkids2-decomp) ⭐ 200 | 🐛 4 | 🌐 C | 📅 2026-10-23
 * [Banjo-Tooie](https://github.com/mr-wiseguy/banjo-tooie) ⭐ 158 | 🐛 3 | 🌐 C | 📅 2026-11-08
@@ -86,10 +86,10 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 * [Bomberman Hero](https://github.com/bomberhackers/bmhero) ⭐ 65 | 🐛 0 | 🌐 C | 📅 2026-04-24
 * [Pokémon Stadium 2](https://github.com/pret/pokestadiumgs) ⭐ 62 | 🐛 0 | 🌐 C | 📅 2026-07-10
 * [Mario Party 2](https://github.com/mariopartyrd/marioparty2) ⭐ 56 | 🐛 0 | 🌐 C | 📅 2026-04-26
-* [⚠️ Body Harvest](https://github.com/jaytheham/body-harvest-decompilation) ⭐ 47 | 🐛 2 | 🌐 C | 📅 2026-11-28
+* [⚠️ Body Harvest](https://github.com/jaytheham/body-harvest-decompilation) ⭐ 47 | 🐛 2 | 🌐 C | 📅 2026-11-30
 * [Neon Genesis Evangelion 64](https://github.com/farisawan-2000/evangelion) ⭐ 38 | 🐛 2 | 🌐 C | 📅 2025-07-13
 * [Bomberman 64](https://github.com/bomberhackers/bm64) ⭐ 36 | 🐛 0 | 🌐 C | 📅 2026-03-08
-* [Mario Golf](https://github.com/monde-lointain/mariogolf64) ⭐ 28 | 🐛 3 | 🌐 C | 📅 2026-11-27
+* [Mario Golf](https://github.com/monde-lointain/mariogolf64) ⭐ 28 | 🐛 3 | 🌐 C | 📅 2026-11-30
 * [Blast Corps](https://github.com/SlaveOfIDO/blastcorps) ⭐ 23 | 🐛 0 | 🌐 C | 📅 2026-10-22
 * [Superman 64](https://github.com/farisawan-2000/superman) ⭐ 22 | 🐛 0 | 🌐 Assembly | 📅 2021-04-17
 * [BattleTanx: Global Assault (Native PC Port)](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PC-Port) ⭐ 21 | 🐛 3 | 🌐 C | 📅 2026-10-15
@@ -108,20 +108,20 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## GameBoy Advance
 
-* [Pokémon Emerald](https://github.com/pret/pokeemerald) ⭐ 3,722 | 🐛 84 | 🌐 C | 📅 2026-11-23
-* [Pokémon FireRed](https://github.com/pret/pokefirered) ⭐ 1,730 | 🐛 26 | 🌐 C | 📅 2026-10-20
+* [Pokémon Emerald](https://github.com/pret/pokeemerald) ⭐ 3,723 | 🐛 83 | 🌐 C | 📅 2026-11-29
+* [Pokémon FireRed](https://github.com/pret/pokefirered) ⭐ 1,733 | 🐛 26 | 🌐 C | 📅 2026-10-20
 * [Pokémon Ruby](https://github.com/pret/pokeruby) ⭐ 1,017 | 🐛 36 | 🌐 C | 📅 2026-09-29
 * [The Legend of Zelda: Minish Cap](https://github.com/zeldaret/tmc) ⭐ 943 | 🐛 2 | 🌐 C | 📅 2026-11-22
 * [Sonic Advance 2](https://github.com/SAT-R/sa2) ⭐ 706 | 🐛 7 | 🌐 C | 📅 2026-11-17
 * [Pokémon Mystery Dungeon: Red Rescue Team](https://github.com/pret/pmd-red) ⭐ 296 | 🐛 3 | 🌐 C | 📅 2026-11-24
-* [Kirby & The Amazing Mirror](https://github.com/jiangzhengwenjz/katam) ⭐ 164 | 🐛 12 | 🌐 C | 📅 2026-11-16
-* [Pokémon Pinball Ruby & Sapphire](https://github.com/pret/pokepinballrs) ⭐ 159 | 🐛 12 | 🌐 Assembly | 📅 2026-10-11
+* [Kirby & The Amazing Mirror](https://github.com/jiangzhengwenjz/katam) ⭐ 164 | 🐛 12 | 🌐 C | 📅 2026-11-29
+* [Pokémon Pinball Ruby & Sapphire](https://github.com/pret/pokepinballrs) ⭐ 159 | 🐛 11 | 🌐 Assembly | 📅 2026-11-29
 * [Sonic Advance 3](https://github.com/SAT-R/sa3) ⭐ 98 | 🐛 0 | 🌐 C | 📅 2026-11-23
 * [Sonic Advance](https://github.com/SAT-R/sa1) ⚠️ Archived
 * [Pokémon Emerald (JP)](https://github.com/pret/pokeemerald-jp) ⭐ 71 | 🐛 3 | 🌐 Assembly | 📅 2021-10-08
 * [Phoenix Wright: Ace Attorney](https://github.com/atasro2/pwaa1) ⭐ 58 | 🐛 3 | 🌐 C | 📅 2026-09-12
 * [Banjo-Kazooie: Grunty's Revenge](https://github.com/jellees/bkgr) ⭐ 45 | 🐛 0 | 🌐 Assembly | 📅 2026-10-19
-* [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) ⭐ 45 | 🐛 0 | 🌐 Assembly | 📅 2026-11-28
+* [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) ⭐ 45 | 🐛 0 | 🌐 Assembly | 📅 2026-11-29
 * [Mario Kart: Super Circuit](https://github.com/jellees/mksc) ⭐ 35 | 🐛 0 | 🌐 Assembly | 📅 2024-10-30
 * [Mother 1+2](https://github.com/Normmatt/m12) ⭐ 30 | 🐛 0 | 🌐 C | 📅 2026-09-24
 * [Klonoa: Empire of Dreams](https://github.com/Dream-Atelier/kl-eod-decomp) ⭐ 17 | 🐛 8 | 🌐 C | 📅 2026-10-05
@@ -131,14 +131,14 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## Nintendo Gamecube
 
-* [⚠️ Super Smash Bros. Melee](https://github.com/doldecomp/melee) ⭐ 2,481 | 🐛 27 | 🌐 C | 📅 2026-11-27
+* [⚠️ Super Smash Bros. Melee](https://github.com/doldecomp/melee) ⭐ 2,483 | 🐛 27 | 🌐 C | 📅 2026-11-27
 * [The Legend of Zelda: Twilight Princess](https://github.com/zeldaret/tp) ⭐ 2,154 | 🐛 42 | 🌐 C++ | 📅 2026-06-23
-* [Animal Crossing](https://github.com/acreteam/ac-decomp) ⭐ 1,450 | 🐛 4 | 🌐 C | 📅 2026-11-07
-* [The Legend of Zelda: Wind Waker](https://github.com/zeldaret/tww) ⭐ 1,188 | 🐛 184 | 🌐 C++ | 📅 2026-11-07
+* [Animal Crossing](https://github.com/acreteam/ac-decomp) ⭐ 1,451 | 🐛 4 | 🌐 C | 📅 2026-11-07
+* [The Legend of Zelda: Wind Waker](https://github.com/zeldaret/tww) ⭐ 1,187 | 🐛 184 | 🌐 C++ | 📅 2026-11-29
 * [Mario Party 4](https://github.com/mariopartyrd/marioparty4) ⭐ 894 | 🐛 4 | 🌐 C | 📅 2026-10-15
 * [Pikmin 2](https://github.com/projectPiki/pikmin2) ⭐ 395 | 🐛 4 | 🌐 C++ | 📅 2026-10-20
-* [Super Mario Sunshine](https://github.com/doldecomp/sms) ⭐ 391 | 🐛 5 | 🌐 C++ | 📅 2026-11-27
-* [Pikmin](https://github.com/projectPiki/pikmin) ⭐ 336 | 🐛 3 | 🌐 C | 📅 2026-10-06
+* [Super Mario Sunshine](https://github.com/doldecomp/sms) ⭐ 391 | 🐛 5 | 🌐 C++ | 📅 2026-11-29
+* [Pikmin](https://github.com/projectPiki/pikmin) ⭐ 337 | 🐛 3 | 🌐 C | 📅 2026-10-06
 * [Mario Kart: Double Dash!!](https://github.com/doldecomp/mkdd) ⭐ 222 | 🐛 14 | 🌐 C++ | 📅 2026-11-15
 * [SpongeBob SquarePants: Battle for Bikini Bottom](https://github.com/bfbbdecomp/bfbb) ⭐ 197 | 🐛 9 | 🌐 C++ | 📅 2026-10-29
 * [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd) ⭐ 156 | 🐛 0 | 🌐 C | 📅 2026-09-27
@@ -166,9 +166,9 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 ## Nintendo DS
 
 * [Pokémon HeartGold](https://github.com/pret/pokeheartgold) ⭐ 772 | 🐛 23 | 🌐 Assembly | 📅 2026-11-27
-* [Pokémon Platinum](https://github.com/pret/pokeplatinum) ⭐ 622 | 🐛 14 | 🌐 C | 📅 2026-11-28
+* [Pokémon Platinum](https://github.com/pret/pokeplatinum) ⭐ 623 | 🐛 16 | 🌐 C | 📅 2026-11-29
 * [Pokémon Diamond](https://github.com/pret/pokediamond) ⭐ 556 | 🐛 6 | 🌐 Assembly | 📅 2026-10-11
-* [Pokémon Mystery Dungeon: Explorers of Sky](https://github.com/pret/pmd-sky) ⭐ 154 | 🐛 3 | 🌐 Assembly | 📅 2026-11-07
+* [Pokémon Mystery Dungeon: Explorers of Sky](https://github.com/pret/pmd-sky) ⭐ 154 | 🐛 2 | 🌐 Assembly | 📅 2026-11-29
 * [The Legend of Zelda: Phantom Hourglass](https://github.com/zeldaret/ph) ⭐ 124 | 🐛 40 | 🌐 C++ | 📅 2026-10-09
 * [New Super Mario Bros.](https://github.com/NSMB-Decomp/nsmb) ⭐ 76 | 🐛 5 | 🌐 C++ | 📅 2026-11-01
 * [Pokémon Black](https://github.com/pokemodding/pokeblack) ⭐ 71 | 🐛 3 | 🌐 Assembly | 📅 2026-10-17
@@ -176,26 +176,26 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 * [Mario Kart DS](https://github.com/XorTroll/mkds-re) ⭐ 68 | 🐛 0 | 🌐 C | 📅 2025-01-24
 * [Sonic Rush Adventure](https://github.com/RushRE/SonicRushAdventure-Decomp) ⭐ 51 | 🐛 1 | 🌐 C | 📅 2026-10-27
 * [Mario Party DS](https://github.com/mariopartyrd/mariopartyds) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2025-04-17
-* [The Legend of Zelda: Spirit Tracks](https://github.com/yanis002/st) ⭐ 17 | 🐛 0 | 🌐 C++ | 📅 2026-11-28
+* [The Legend of Zelda: Spirit Tracks](https://github.com/yanis002/st) ⭐ 17 | 🐛 0 | 🌐 C++ | 📅 2026-11-30
 * [Super Mario 64 DS](https://github.com/matty45/sm64ds-decomp) ⚠️ Archived
 * [Rock Band 3 (Nintendo DS)](https://github.com/ieee802dot11ac/rb3ds)
 
 ## Nintendo Wii
 
 * [The Legend of Zelda: Twilight Princess](https://github.com/zeldaret/tp) ⭐ 2,154 | 🐛 42 | 🌐 C++ | 📅 2026-06-23
-* [Super Mario Galaxy](https://github.com/SMGCommunity/Petari) ⭐ 1,362 | 🐛 0 | 🌐 C++ | 📅 2026-11-23
+* [Super Mario Galaxy](https://github.com/SMGCommunity/Petari) ⭐ 1,361 | 🐛 1 | 🌐 C++ | 📅 2026-11-23
 * [Mario Kart Wii](https://github.com/riidefi/mkw) ⭐ 483 | 🐛 31 | 🌐 C | 📅 2025-09-16
-* [The Legend of Zelda: Skyward Sword](https://github.com/zeldaret/ss) ⭐ 255 | 🐛 25 | 🌐 C++ | 📅 2026-10-20
+* [The Legend of Zelda: Skyward Sword](https://github.com/zeldaret/ss) ⭐ 256 | 🐛 25 | 🌐 C++ | 📅 2026-10-20
 * [Wii Menu](https://github.com/koopthekoopa/wii-ipl) ⭐ 228 | 🐛 4 | 🌐 C | 📅 2026-10-15
 * [Wii Sports](https://github.com/doldecomp/ogws) ⭐ 190 | 🐛 10 | 🌐 C | 📅 2026-10-25
-* [New Super Mario Bros. Wii](https://github.com/NSMBW-Community/NSMBW-Decomp) ⭐ 159 | 🐛 9 | 🌐 C | 📅 2026-11-28
+* [New Super Mario Bros. Wii](https://github.com/NSMBW-Community/NSMBW-Decomp) ⭐ 160 | 🐛 9 | 🌐 C | 📅 2026-11-29
 * [Rock Band 3 (Wii)](https://github.com/DarkRTA/rb3) ⭐ 130 | 🐛 0 | 🌐 C++ | 📅 2026-10-28
 * [Super Smash Bros. Brawl](https://github.com/doldecomp/brawl) ⭐ 123 | 🐛 14 | 🌐 C | 📅 2026-11-22
 * [Super Paper Mario](https://github.com/seekyct/spm-decomp) ⭐ 108 | 🐛 7 | 🌐 C | 📅 2026-11-18
-* [Super Mario Galaxy 2](https://github.com/SMGCommunity/Garigari) ⭐ 107 | 🐛 4 | 🌐 C | 📅 2026-11-27
+* [Super Mario Galaxy 2](https://github.com/SMGCommunity/Garigari) ⭐ 107 | 🐛 3 | 🌐 C | 📅 2026-11-29
 * [The Legend of Zelda: Ocarina of Time (& Wii Virtual Console N64 Emulator)](https://github.com/zeldaret/oot-vc) ⭐ 96 | 🐛 1 | 🌐 C | 📅 2026-09-06
 * [Kirby's Epic Yarn](https://github.com/swiftshine/key) ⭐ 58 | 🐛 1 | 🌐 C++ | 📅 2026-10-14
-* [Mario Party 8](https://github.com/mariopartyrd/marioparty8) ⭐ 30 | 🐛 0 | 🌐 C | 📅 2026-11-28
+* [Mario Party 8](https://github.com/mariopartyrd/marioparty8) ⭐ 30 | 🐛 1 | 🌐 C | 📅 2026-11-28
 * [Pokémon Battle Revolution](https://github.com/bgsamm/pbr-dtk) ⭐ 30 | 🐛 3 | 🌐 C++ | 📅 2026-11-23
 * [Mario Party 9](https://github.com/mariopartyrd/marioparty9) ⭐ 27 | 🐛 0 | 🌐 C | 📅 2025-04-01
 * [New Play Control! Pikmin 2](https://github.com/projectPiki/pik2wii) ⭐ 22 | 🐛 0 | 🌐 C++ | 📅 2026-10-12
@@ -217,12 +217,12 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [New Super Mario Bros. U](https://github.com/aboood40091/red-pro2) ⭐ 52 | 🐛 0 | 🌐 C++ | 📅 2026-10-06
 * [Sonic Lost World](https://github.com/Radfordhound/OpenLW) ⭐ 21 | 🐛 1 | 🌐 C++ | 📅 2024-04-15
-* [Splatoon](https://github.com/Dexx-io/Splatoon-Decomp) ⭐ 20 | 🐛 1 | 📅 2024-12-18
+* [Splatoon](https://github.com/Dexx-io/Splatoon-Decomp) ⭐ 21 | 🐛 1 | 📅 2024-12-18
 
 ## Nintendo Switch
 
-* [The Legend of Zelda: Breath of The Wild](https://github.com/zeldaret/botw) ⭐ 2,511 | 🐛 21 | 🌐 C++ | 📅 2026-11-28
-* [Minecraft: Nintendo Switch Edition](https://github.com/GRAnimated/MinecraftLCE) ⭐ 629 | 🐛 15 | 🌐 C++ | 📅 2026-11-19
+* [The Legend of Zelda: Breath of The Wild](https://github.com/zeldaret/botw) ⭐ 2,510 | 🐛 22 | 🌐 C++ | 📅 2026-11-29
+* [Minecraft: Nintendo Switch Edition](https://github.com/GRAnimated/MinecraftLCE) ⭐ 630 | 🐛 15 | 🌐 C++ | 📅 2026-11-19
 * [Super Mario Odyssey](https://github.com/MonsterDruide1/OdysseyDecomp) ⭐ 522 | 🐛 235 | 🌐 C++ | 📅 2026-11-25
 * [Lego City Undercover](https://github.com/Nintendocustom/Lego-City-Undercover-Decompilation) ⭐ 32 | 🐛 2 | 🌐 C++ | 📅 2026-11-21
 * [The Legend of Zelda: Link's Awakening](https://github.com/Owen-Splat/las-decomp) ⭐ 13 | 🐛 0 | 📅 2026-03-21
@@ -230,15 +230,15 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## Xbox
 
-* [⚠️ Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp) ⭐ 9 | 🐛 1 | 🌐 C | 📅 2026-10-10
+* [⚠️ Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp) ⭐ 9 | 🐛 1 | 🌐 C | 📅 2026-11-29
 
 ## PlayStation
 
-* [Metal Gear Solid](https://github.com/FoxdieTeam/mgs_reversing) ⭐ 837 | 🐛 12 | 🌐 C | 📅 2026-11-24
+* [Metal Gear Solid](https://github.com/FoxdieTeam/mgs_reversing) ⭐ 838 | 🐛 12 | 🌐 C | 📅 2026-11-30
 * [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK) ⭐ 461 | 🐛 20 | 🌐 C | 📅 2026-07-05
 * [Final Fantasy VII](https://github.com/xeeynamo/ff7-decomp) ⭐ 190 | 🐛 4 | 🌐 C | 📅 2026-11-15
 * [Doom PSX](https://github.com/Erick194/PSXDOOM-RE) ⭐ 163 | 🐛 1 | 🌐 C | 📅 2025-05-30
-* [Crash Bandicoot 2: Cortex Strikes Back](https://github.com/ughman/c2c) ⭐ 95 | 🐛 0 | 🌐 C | 📅 2020-09-30
+* [Crash Bandicoot 2: Cortex Strikes Back](https://github.com/ughman/c2c) ⭐ 96 | 🐛 0 | 🌐 C | 📅 2020-09-30
 * [MediEvil](https://github.com/medievildecompilation/medievil-decomp) ⭐ 73 | 🐛 0 | 🌐 C | 📅 2026-02-23
 * [Frogger (1997)](https://github.com/HighwayFrogs/frogger-psx) ⭐ 60 | 🐛 0 | 🌐 C | 📅 2025-06-17
 * [LSD: Dream Emulator](https://github.com/FirecatFG/lsddecomp) ⭐ 15 | 🐛 1 | 🌐 C | 📅 2024-09-13
@@ -257,17 +257,17 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## Xbox 360
 
-* [Sonic Unleashed](https://github.com/hedge-dev/UnleashedRecomp) ⭐ 5,437 | 🐛 235 | 🌐 C++ | 📅 2026-11-28
-* [Blue Dragon](https://github.com/zolaware/reblue) ⭐ 949 | 🐛 38 | 🌐 C++ | 📅 2026-11-27
-* [Ace Combat 6: Fires of Liberation](https://github.com/sal063/AC6_recomp) ⭐ 611 | 🐛 35 | 🌐 C++ | 📅 2026-08-22
+* [Sonic Unleashed](https://github.com/hedge-dev/UnleashedRecomp) ⭐ 5,440 | 🐛 235 | 🌐 C++ | 📅 2026-11-28
+* [Blue Dragon](https://github.com/zolaware/reblue) ⭐ 951 | 🐛 29 | 🌐 C++ | 📅 2026-11-29
+* [Ace Combat 6: Fires of Liberation](https://github.com/sal063/AC6_recomp) ⭐ 612 | 🐛 35 | 🌐 C++ | 📅 2026-08-22
 * [Viva Pinata: Trouble In Paradise](https://github.com/SolarCookies/TiP-Recomp) ⭐ 272 | 🐛 7 | 🌐 C++ | 📅 2026-11-11
-* [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut) ⭐ 250 | 🐛 4 | 🌐 C++ | 📅 2026-11-27
+* [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut) ⭐ 250 | 🐛 5 | 🌐 C++ | 📅 2026-11-27
 * [Halo Reach](https://github.com/ChimpsAtSea/Reach) ⭐ 78 | 🐛 3 | 🌐 C++ | 📅 2026-10-01
-* [Minecraft: Xbox 360 Edition](https://github.com/LCERD/Minecraft-Xbox-360-Decompilation) ⭐ 76 | 🐛 1 | 🌐 C++ | 📅 2025-09-27
+* [Minecraft: Xbox 360 Edition](https://github.com/LCERD/Minecraft-Xbox-360-Decompilation) ⭐ 77 | 🐛 1 | 🌐 C++ | 📅 2025-09-27
 * [Rock Band 3 (Xbox 360)](https://github.com/ihatecompvir/band3_recomp) ⭐ 59 | 🐛 0 | 🌐 C++ | 📅 2026-10-02
 * [Destroy All Humans: Path of the Furon](https://github.com/masterspike52/reDAHM) ⭐ 57 | 🐛 4 | 🌐 C++ | 📅 2026-09-26
 * [Halo 3 Delta](https://github.com/twist84/halo3_cache_release_recomp/) ⭐ 54 | 🐛 0 | 🌐 C++ | 📅 2026-06-22
-* [Dance Central 3](https://github.com/rjkiv/dc3-decomp) ⭐ 49 | 🐛 0 | 🌐 C++ | 📅 2026-11-28
+* [Dance Central 3](https://github.com/rjkiv/dc3-decomp) ⭐ 49 | 🐛 0 | 🌐 C++ | 📅 2026-11-29
 * [Crackdown 2](https://github.com/matty45/Crackdown2-Recomp) ⭐ 42 | 🐛 8 | 🌐 Python | 📅 2026-08-07
 * [Crackdown](https://github.com/SkiddyToast/Crackdown) ⭐ 38 | 🐛 2 | 🌐 C++ | 📅 2026-03-04
 * [Guitar Hero 2](https://github.com/YoshiCrystal9/re-gh2) ⭐ 38 | 🐛 2 | 🌐 C++ | 📅 2026-02-27
@@ -283,13 +283,13 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ## PC / Computer
 
-* [Space Cadet Pinball](https://github.com/k4zmu2a/SpaceCadetPinball) ⭐ 4,812 | 🐛 73 | 🌐 C++ | 📅 2024-08-21
-* [Lego Island](https://github.com/isledecomp/isle) ⭐ 3,505 | 🐛 4 | 🌐 C++ | 📅 2026-11-24
-* [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed) ⭐ 1,408 | 🐛 215 | 🌐 C++ | 📅 2026-11-29
+* [Space Cadet Pinball](https://github.com/k4zmu2a/SpaceCadetPinball) ⭐ 4,815 | 🐛 73 | 🌐 C++ | 📅 2024-08-21
+* [Lego Island](https://github.com/isledecomp/isle) ⭐ 3,507 | 🐛 4 | 🌐 C++ | 📅 2026-11-30
+* [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed) ⭐ 1,415 | 🐛 193 | 🌐 C++ | 📅 2026-11-29
 * [Touhou (PC-98)](https://github.com/nmlgc/ReC98) ⭐ 890 | 🐛 4 | 🌐 Assembly | 📅 2026-03-16
 * [Zuma Deluxe](https://github.com/alula/CircleShootApp) ⭐ 106 | 🐛 1 | 🌐 C++ | 📅 2025-12-06
 * [Pizza Tower](https://github.com/femloy/OpenTower) ⭐ 91 | 🐛 0 | 🌐 Game Maker Language | 📅 2026-01-24
-* [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped) ⭐ 87 | 🐛 9 | 🌐 C++ | 📅 2026-11-28
+* [⚠️ Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped) ⭐ 87 | 🐛 11 | 🌐 C++ | 📅 2026-11-29
 * [SkiFree](https://github.com/yuv422/skifree_decomp) ⭐ 74 | 🐛 0 | 🌐 Assembly | 📅 2022-12-08
 * [Deltarune](https://github.com/Team-UPD/DeltaruneDecomp) ⭐ 29 | 🐛 2 | 🌐 Game Maker Language | 📅 2025-10-17
 * [Plants vs Zombies GOTY](https://github.com/Bamcane/re-plants-vs-zombies) ⭐ 13 | 🐛 0 | 🌐 C++ | 📅 2025-11-21
@@ -305,7 +305,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 ## Mobile
 
 * [Sonic the Hedgehog 1 & 2 (Mobile)](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) ⭐ 1,169 | 🐛 16 | 🌐 C++ | 📅 2026-11-28
-* [Sonic the Hedgehog CD (Mobile)](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation) ⭐ 724 | 🐛 7 | 🌐 C++ | 📅 2026-10-26
+* [Sonic the Hedgehog CD (Mobile)](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation) ⭐ 727 | 🐛 7 | 🌐 C++ | 📅 2026-10-26
 * [Sonic Runners](https://github.com/itsmattkc/RunnersDecomp) ⭐ 244 | 🐛 2 | 🌐 C# | 📅 2023-09-06
 * [Minecraft: Pocket Edition](https://github.com/BrentDaMage/mcpe-engine) ⭐ 17 | 🐛 2 | 🌐 C++ | 📅 2026-02-11
 * [Flappy Bird](https://github.com/fr3dsp/FlappyBird-Decomp) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2025-10-28
@@ -315,25 +315,25 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ### This section is for works in progress for categorisation.
 
-* [Diablo](https://github.com/diasurgical/devilution) ⭐ 9,015 | 🐛 43 | 🌐 C++ | 📅 2025-09-15
+* [Diablo](https://github.com/diasurgical/devilution) ⭐ 9,015 | 🐛 35 | 🌐 C++ | 📅 2026-11-30
 
 * [Wipeout](https://github.com/phoboslab/wipeout-rewrite) ⭐ 3,016 | 🐛 75 | 🌐 C | 📅 2026-09-27
 
 * [Driver 2](https://github.com/OpenDriver2/REDRIVER2) ⭐ 1,475 | 🐛 40 | 🌐 C | 📅 2026-09-22
 
-* [Castlevania: Symphony of the Night](https://github.com/xeeynamo/sotn-decomp) ⭐ 1,255 | 🐛 18 | 🌐 C | 📅 2026-11-25
+* [Castlevania: Symphony of the Night](https://github.com/xeeynamo/sotn-decomp) ⭐ 1,256 | 🐛 18 | 🌐 C | 📅 2026-11-25
 
-* [Carmageddon](https://github.com/dethrace-labs/dethrace) ⭐ 1,254 | 🐛 120 | 🌐 C | 📅 2026-11-28
+* [Carmageddon](https://github.com/dethrace-labs/dethrace) ⭐ 1,255 | 🐛 120 | 🌐 C | 📅 2026-11-28
 
-* [Tomb Raider I & II](https://github.com/LostArtefacts/TRX) ⭐ 1,049 | 🐛 160 | 🌐 C | 📅 2026-11-26
+* [Tomb Raider I & II](https://github.com/LostArtefacts/TRX) ⭐ 1,049 | 🐛 162 | 🌐 C | 📅 2026-11-26
 
 * [Silent Hill](https://github.com/Vatuu/silent-hill-decomp) ⭐ 976 | 🐛 9 | 🌐 C | 📅 2026-11-26
 
 * [Sonic Mania](https://github.com/Rubberduckycooly/Sonic-Mania-Decompilation) ⭐ 846 | 🐛 12 | 🌐 C | 📅 2026-11-27
 
-* [Touhou 06: The Embodiment of Scarlet Devil](https://github.com/happyhavoc/th06) ⭐ 636 | 🐛 12 | 🌐 C++ | 📅 2026-11-26
+* [Touhou 06: The Embodiment of Scarlet Devil](https://github.com/happyhavoc/th06) ⭐ 637 | 🐛 11 | 🌐 C++ | 📅 2026-11-29
 
-* [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) ⭐ 598 | 🐛 191 | 🌐 Java | 📅 2026-11-27
+* [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) ⭐ 598 | 🐛 192 | 🌐 Java | 📅 2026-11-27
 
 * [Fallout 2](https://github.com/alexbatalov/fallout2-re) ⭐ 417 | 🐛 11 | 🌐 C | 📅 2024-05-31
 
@@ -341,21 +341,21 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Deus Ex: Human Revolution](https://github.com/rrika/cdcEngineDXHR) ⭐ 333 | 🐛 0 | 🌐 C++ | 📅 2026-10-28
 
-* [Resident Evil - Code: Veronica X](https://github.com/fmil95/recvx-decomp) ⭐ 311 | 🐛 0 | 🌐 C | 📅 2026-11-06
+* [Resident Evil - Code: Veronica X](https://github.com/fmil95/recvx-decomp) ⭐ 312 | 🐛 0 | 🌐 C | 📅 2026-11-06
 
 * [Resident Evil 2](https://github.com/OpenBiohazard2/OpenBiohazard2) ⭐ 303 | 🐛 13 | 🌐 Go | 📅 2026-08-17
 
 * [Street Fighter III: 3rd Strike](https://github.com/crowded-street/3s-decomp) ⭐ 291 | 🐛 0 | 🌐 C | 📅 2026-04-03
 
-* [Sly Cooper and the Thievius Raccoonus](https://github.com/TheOnlyZac/sly1) ⭐ 289 | 🐛 37 | 🌐 C++ | 📅 2026-10-26
+* [Sly Cooper and the Thievius Raccoonus](https://github.com/TheOnlyZac/sly1) ⭐ 290 | 🐛 37 | 🌐 C++ | 📅 2026-10-26
 
-* [Duke Nukem: Zero Hour](https://github.com/gillou68310/dukenukemzerohour) ⭐ 280 | 🐛 0 | 🌐 C | 📅 2025-11-06
+* [Duke Nukem: Zero Hour](https://github.com/gillou68310/dukenukemzerohour) ⭐ 279 | 🐛 0 | 🌐 C | 📅 2025-11-06
 
 * [Need for Speed: Most Wanted](https://github.com/dbalatoni13/nfsmw) ⭐ 265 | 🐛 13 | 🌐 C++ | 📅 2026-11-15
 
 * [Contra](https://github.com/vermiceli/nes-contra-us/) ⭐ 249 | 🐛 0 | 🌐 Assembly | 📅 2026-06-07
 
-* [Fire Emblem: The Sacred Stones](https://github.com/FireEmblemUniverse/fireemblem8u) ⭐ 239 | 🐛 14 | 🌐 Assembly | 📅 2026-11-17
+* [Fire Emblem: The Sacred Stones](https://github.com/FireEmblemUniverse/fireemblem8u) ⭐ 240 | 🐛 14 | 🌐 Assembly | 📅 2026-11-17
 
 * [Halo: Combat Evolved](https://github.com/punpckhdq/halo) ⭐ 214 | 🐛 1 | 🌐 C | 📅 2026-11-18
 
@@ -363,37 +363,37 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Cave Story](https://github.com/gameblabla/CSE2) ⭐ 206 | 🐛 0 | 🌐 C++ | 📅 2026-03-12
 
-* [Vagrant Story](https://github.com/ser-pounce/rood-reverse) ⭐ 197 | 🐛 4 | 🌐 C | 📅 2026-11-23
+* [Vagrant Story](https://github.com/ser-pounce/rood-reverse) ⭐ 197 | 🐛 3 | 🌐 C | 📅 2026-11-29
 
 * [VIB Ribbon](https://github.com/open-ribbon/open-ribbon) ⭐ 196 | 🐛 2 | 🌐 C | 📅 2025-08-26
 
-* [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) ⭐ 191 | 🐛 1 | 🌐 C++ | 📅 2026-10-29
+* [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) ⭐ 191 | 🐛 1 | 🌐 C++ | 📅 2026-11-29
 
 * [Spyro the Dragon](https://github.com/TheMobyCollective/spyro-1) ⭐ 185 | 🐛 2 | 🌐 C | 📅 2026-11-08
 
-* [Test Drive Unlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) ⭐ 182 | 🐛 56 | 🌐 C++ | 📅 2026-11-28
+* [Test Drive Unlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) ⭐ 185 | 🐛 55 | 🌐 C++ | 📅 2026-11-29
 
-* [Silent Hill 3](https://github.com/dreamingmoths/memory-of-alessa) ⭐ 180 | 🐛 13 | 🌐 C | 📅 2026-11-28
+* [Silent Hill 3](https://github.com/dreamingmoths/memory-of-alessa) ⭐ 180 | 🐛 12 | 🌐 C | 📅 2026-11-29
 
 * [Metroid: Zero Mission](https://github.com/metroidret/mzm) ⭐ 165 | 🐛 22 | 🌐 C | 📅 2026-11-23
 
 * [Shadow of the Colossus](https://github.com/Fantaskink/SOTC) ⭐ 159 | 🐛 2 | 🌐 C | 📅 2026-03-02
 
-* [Xenoblade](https://github.com/xbret/xenoblade) ⭐ 153 | 🐛 1 | 🌐 C | 📅 2026-06-28
+* [Grand Theft Auto 2](https://github.com/CriminalRETeam/gta2_re) ⭐ 153 | 🐛 8 | 🌐 C++ | 📅 2026-10-30
 
-* [Grand Theft Auto 2](https://github.com/CriminalRETeam/gta2_re) ⭐ 152 | 🐛 8 | 🌐 C++ | 📅 2026-10-30
+* [Xenoblade](https://github.com/xbret/xenoblade) ⭐ 153 | 🐛 1 | 🌐 C | 📅 2026-06-28
 
 * [Cosmo's Cosmic Adventure](https://github.com/smitelli/cosmore) ⭐ 147 | 🐛 2 | 🌐 C | 📅 2024-10-23
 
-* [Spider-Man](https://github.com/krystalgamer/spidey-decomp) ⭐ 142 | 🐛 21 | 🌐 C | 📅 2026-10-07
+* [Spider-Man](https://github.com/krystalgamer/spidey-decomp) ⭐ 141 | 🐛 21 | 🌐 C | 📅 2026-10-07
 
 * [Fatal Frame](https://github.com/mikompilation/himuro) ⭐ 140 | 🐛 0 | 🌐 C | 📅 2026-11-21
 
-* [Dark Cloud](https://github.com/adubbz/dcdecomp) ⭐ 138 | 🐛 33 | 🌐 C++ | 📅 2026-10-28
+* [Dark Cloud](https://github.com/adubbz/dcdecomp) ⭐ 139 | 🐛 33 | 🌐 C++ | 📅 2026-10-28
+
+* [Black and White](https://github.com/openblack/bw1-decomp) ⭐ 138 | 🐛 28 | 🌐 C++ | 📅 2026-11-29
 
 * [Runescape (2003)](https://github.com/2003scape/rsc-c) ⭐ 138 | 🐛 49 | 🌐 C | 📅 2026-10-19
-
-* [Black and White](https://github.com/openblack/bw1-decomp) ⭐ 137 | 🐛 27 | 🌐 C++ | 📅 2026-11-28
 
 * [Xenogears](https://github.com/ladysilverberg/xenogears-decomp) ⚠️ Archived
 
@@ -403,13 +403,13 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Barnyard](https://github.com/InfiniteC0re/OpenBarnyard) ⭐ 108 | 🐛 2 | 🌐 C++ | 📅 2026-11-22
 
-* [Star Wars Episode 1: Racer](https://github.com/tim-tim707/SW_RACER_RE) ⭐ 94 | 🐛 26 | 🌐 C++ | 📅 2026-11-27
+* [Star Wars Episode 1: Racer](https://github.com/tim-tim707/SW_RACER_RE) ⭐ 94 | 🐛 26 | 🌐 C++ | 📅 2026-11-29
 
-* [Legacy of Kain: Soul Reaver](https://github.com/fmil95/soul-re) ⭐ 91 | 🐛 0 | 🌐 C | 📅 2026-11-28
+* [Legacy of Kain: Soul Reaver](https://github.com/fmil95/soul-re) ⭐ 91 | 🐛 0 | 🌐 C | 📅 2026-11-30
 
 * [Chrono Cross](https://github.com/jdperos/chrono-cross-decomp) ⭐ 85 | 🐛 16 | 🌐 C | 📅 2026-04-14
 
-* [Metroid Fusion](https://github.com/metroidret/mf) ⭐ 85 | 🐛 7 | 🌐 C | 📅 2026-11-28
+* [Metroid Fusion](https://github.com/metroidret/mf) ⭐ 84 | 🐛 7 | 🌐 C | 📅 2026-11-28
 
 * [Xenogears (non-matching)](https://github.com/yaz0r/Noah) ⭐ 82 | 🐛 1 | 🌐 C++ | 📅 2026-04-22
 
@@ -417,7 +417,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Hitman: Codename 47](https://github.com/0danny/re47) ⚠️ Archived
 
-* [Mafia: The City of Lost Heaven](https://github.com/Marvisak/mafia-re) ⭐ 71 | 🐛 0 | 🌐 C++ | 📅 2026-11-21
+* [Mafia: The City of Lost Heaven](https://github.com/Marvisak/mafia-re) ⭐ 73 | 🐛 0 | 🌐 C++ | 📅 2026-11-21
 
 * [Space Station Silicon Valley](https://github.com/mkst/sssv) ⭐ 69 | 🐛 0 | 🌐 C | 📅 2026-11-25
 
@@ -429,7 +429,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Rhythm Heaven DS](https://github.com/patataofcourse/rhgold) ⭐ 55 | 🐛 1 | 🌐 C | 📅 2026-11-22
 
-* [de Blob](https://github.com/AdventureT/OpenToshi) ⭐ 53 | 🐛 4 | 🌐 C++ | 📅 2026-10-24
+* [de Blob](https://github.com/AdventureT/OpenToshi) ⭐ 54 | 🐛 4 | 🌐 C++ | 📅 2026-10-24
 
 * [Jurassic Park: Operation Genesis](https://github.com/AdventureT/OpenJPOG) ⭐ 52 | 🐛 0 | 🌐 C++ | 📅 2026-01-20
 
@@ -439,7 +439,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Final Fantasy Crystal Chronicles](https://github.com/zcanann/FFCC-Decomp) ⭐ 50 | 🐛 4 | 🌐 C | 📅 2026-11-26
 
-* [Monster Hunter](https://github.com/2Tie/mh1j) ⭐ 50 | 🐛 2 | 🌐 C | 📅 2026-11-25
+* [Monster Hunter](https://github.com/2Tie/mh1j) ⭐ 50 | 🐛 2 | 🌐 C | 📅 2026-11-29
 
 * [FlatOut 2](https://github.com/ZackWilde27/FlatOut-2-decomp) ⭐ 49 | 🐛 0 | 🌐 C | 📅 2025-10-16
 
@@ -447,9 +447,9 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Megaman Zero 3](https://github.com/mmzret/rmz3) ⭐ 48 | 🐛 262 | 🌐 Assembly | 📅 2026-07-24
 
-* [Digimon World 3](https://github.com/markisha64/ddw3) ⭐ 47 | 🐛 2 | 🌐 Assembly | 📅 2026-04-13
+* [SSX 3](https://github.com/ssxdecomp/ssx3) ⭐ 48 | 🐛 0 | 🌐 C++ | 📅 2026-11-15
 
-* [SSX 3](https://github.com/ssxdecomp/ssx3) ⭐ 47 | 🐛 0 | 🌐 C++ | 📅 2026-11-15
+* [Digimon World 3](https://github.com/markisha64/ddw3) ⭐ 47 | 🐛 2 | 🌐 Assembly | 📅 2026-04-13
 
 * [Colin McRae Rally 2.0](https://github.com/CMR2Decomp/CMR2Decomp) ⭐ 46 | 🐛 1 | 🌐 HTML | 📅 2026-09-20
 
@@ -457,13 +457,13 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Balloon Fight](https://github.com/LuigiBlood/balloonfight_dis) ⭐ 45 | 🐛 0 | 🌐 Assembly | 📅 2018-10-21
 
+* [ShortLine](https://github.com/konovalov-aleks/reSL) ⭐ 45 | 🐛 6 | 🌐 C++ | 📅 2026-08-08
+
 * [Aidyn Chronicles](https://github.com/blackgamma7/aidyn) ⭐ 44 | 🐛 1 | 🌐 C++ | 📅 2026-10-26
 
 * [Geometry Dash](https://github.com/aloaf812/GD) ⭐ 44 | 🐛 6 | 🌐 C++ | 📅 2026-10-29
 
 * [Klonoa 2: Lunatea's Veil](https://github.com/entriphy/kl2_lv_decomp) ⭐ 44 | 🐛 0 | 🌐 C | 📅 2025-03-07
-
-* [ShortLine](https://github.com/konovalov-aleks/reSL) ⭐ 44 | 🐛 6 | 🌐 C++ | 📅 2026-08-08
 
 * [Monster Hunter Portable 2nd G](https://github.com/tclamb/mhp2g-decomp) ⭐ 42 | 🐛 3 | 🌐 C++ | 📅 2026-11-17
 
@@ -473,13 +473,13 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Croc: Legend of the Gobbos](https://github.com/xeeynamo/croc) ⭐ 40 | 🐛 0 | 🌐 C | 📅 2024-03-31
 
-* [Fire Emblem: The Blazing Blade](https://github.com/MokhaLeee/FireEmblem7J) ⭐ 39 | 🐛 3 | 🌐 Assembly | 📅 2026-11-08
+* [Fire Emblem: The Blazing Blade](https://github.com/MokhaLeee/FireEmblem7J) ⭐ 39 | 🐛 2 | 🌐 Assembly | 📅 2026-11-29
 
 * [Need for Speed: Underground](https://github.com/dbalatoni13/nfsug) ⭐ 39 | 🐛 0 | 🌐 C | 📅 2026-02-04
 
-* [The World Ends With You](https://github.com/Yotona/twewy) ⭐ 38 | 🐛 1 | 🌐 C | 📅 2026-10-30
+* [Tokyo Bus Guide](https://github.com/lhsazevedo/tbg-decomp) ⭐ 39 | 🐛 1 | 🌐 PHP | 📅 2026-11-27
 
-* [Tokyo Bus Guide](https://github.com/lhsazevedo/tbg-decomp) ⭐ 38 | 🐛 1 | 🌐 PHP | 📅 2026-11-27
+* [The World Ends With You](https://github.com/Yotona/twewy) ⭐ 38 | 🐛 1 | 🌐 C | 📅 2026-10-30
 
 * [Castlevania: Order of Ecclesia](https://github.com/lagolunatic/ooe) ⭐ 37 | 🐛 0 | 🌐 C | 📅 2025-05-04
 
@@ -489,7 +489,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Gauntlet Legends](https://github.com/drahsid/gauntlet-legends) ⭐ 34 | 🐛 0 | 🌐 C | 📅 2026-04-30
 
-* [Nocturne](https://github.com/NearlyTRex/NocturneDecomp) ⭐ 34 | 🐛 4 | 🌐 Assembly | 📅 2026-11-28
+* [Nocturne](https://github.com/NearlyTRex/NocturneDecomp) ⭐ 34 | 🐛 4 | 🌐 Assembly | 📅 2026-11-29
 
 * [Mario Party 7](https://github.com/mariopartyrd/marioparty7) ⭐ 33 | 🐛 2 | 🌐 C | 📅 2026-06-03
 
@@ -539,7 +539,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Naruto: Gekitō Ninja Taisen! 4](https://github.com/doldecomp/gnt4) ⭐ 25 | 🐛 0 | 🌐 Assembly | 📅 2022-08-10
 
-* [Resident Evil: Dead Aim](https://github.com/cakehonolulu/Bullseye) ⭐ 25 | 🐛 0 | 🌐 C++ | 📅 2026-08-01
+* [Resident Evil: Dead Aim](https://github.com/cakehonolulu/Bullseye) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2026-11-29
 
 * [SSX](https://github.com/ssxdecomp/ssx) ⭐ 25 | 🐛 2 | 🌐 Python | 📅 2026-10-06
 
@@ -555,7 +555,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Oregon Trail II](https://github.com/katstasaph/otii) ⭐ 23 | 🐛 4 | 🌐 C | 📅 2025-08-01
 
-* [Star Wars: Rogue Squadron](https://github.com/Tmcg2/rogue_squadron64) ⭐ 23 | 🐛 1 | 🌐 C | 📅 2026-11-27
+* [Star Wars: Rogue Squadron](https://github.com/Tmcg2/rogue_squadron64) ⭐ 23 | 🐛 1 | 🌐 C | 📅 2026-11-29
 
 * [The Sims 2: Castaway](https://github.com/HaydnTrigg/Castaway) ⭐ 22 | 🐛 0 | 🌐 C | 📅 2026-01-21
 
@@ -569,7 +569,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Duke Nukem 64](https://github.com/nblood/duke64-re) ⭐ 20 | 🐛 0 | 🌐 C | 📅 2025-08-04
 
-* [Star Ocean: Blue Sphere](https://github.com/animaone/star-ocean-blue-sphere-source-code) ⭐ 19 | 🐛 0 | 🌐 Assembly | 📅 2025-10-08
+* [Star Ocean: Blue Sphere](https://github.com/animaone/star-ocean-blue-sphere-source-code) ⭐ 20 | 🐛 0 | 🌐 Assembly | 📅 2025-10-08
 
 * [Xenosaga Episode 1 - Der Wille zur Macht](https://github.com/squareman/xenosaga) ⭐ 19 | 🐛 0 | 🌐 C | 📅 2024-08-18
 
@@ -599,13 +599,13 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Bloons TD 5](https://github.com/NKHook/BTD5-Decomp) ⭐ 16 | 🐛 0 | 🌐 C++ | 📅 2024-11-04
 
+* [Diamond Rush](https://github.com/palaceswitcher/Diamond-Rush-Decomp) ⭐ 16 | 🐛 1 | 🌐 Java | 📅 2026-11-16
+
 * [Donald Land](https://github.com/brunovalads/donald-land) ⭐ 16 | 🐛 0 | 🌐 Assembly | 📅 2018-12-19
 
 * [FlatOut: Ultimate Carnage](https://github.com/ZackWilde27/FlatOut-UC-Decomp) ⭐ 16 | 🐛 0 | 🌐 C++ | 📅 2025-10-22
 
 * [Inazuma Eleven Strikers](https://github.com/SwareJonge/IEStrikers) ⭐ 16 | 🐛 0 | 🌐 C | 📅 2024-06-13
-
-* [Diamond Rush](https://github.com/palaceswitcher/Diamond-Rush-Decomp) ⭐ 15 | 🐛 1 | 🌐 Java | 📅 2026-11-16
 
 * [Lunar 2: Eternal Blue Complete](https://github.com/Zackmon/lunar2-psx-decomp) ⭐ 15 | 🐛 0 | 🌐 C | 📅 2022-04-14
 
@@ -709,7 +709,7 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 * [Idle Office Tycoon](https://github.com/Avenze/ios_reverse_engineering) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2025-06-01
 
-* [Stronghold (1993)](https://github.com/NancyAurum/dest) ⭐ 6 | 🐛 1 | 🌐 C | 📅 2026-11-28
+* [Stronghold (1993)](https://github.com/NancyAurum/dest) ⭐ 6 | 🐛 1 | 🌐 C | 📅 2026-11-30
 
 * [The New Tetris](https://github.com/kiritodv/tnt) ⚠️ Archived
 
@@ -855,4 +855,4 @@ Discussion: <https://github.com/CharlotteCross1998/awesome-game-decompilations/d
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
