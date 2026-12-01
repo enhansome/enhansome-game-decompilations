@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "cyneprepou4uk",
                 "repo": "NES-Games-Disassembly",
-                "stars": 315,
+                "stars": 316,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -154,7 +154,7 @@
                 "open_issues": 22,
                 "owner": "pret",
                 "repo": "pokered",
-                "stars": 5051,
+                "stars": 5053,
                 "topics": [
                   "disassembly",
                   "gameboy",
@@ -240,8 +240,8 @@
                 "id": 147980981,
                 "language": "Assembly",
                 "license": null,
-                "last_commit": "2026-11-29T19:09:46Z",
-                "open_issues": 12,
+                "last_commit": "2026-11-30T19:07:14Z",
+                "open_issues": 11,
                 "owner": "Herringway",
                 "repo": "ebsrc",
                 "stars": 188,
@@ -340,7 +340,7 @@
                 "open_issues": 60,
                 "owner": "pret",
                 "repo": "pokecrystal",
-                "stars": 2561,
+                "stars": 2563,
                 "topics": [
                   "disassembly",
                   "gameboy-color",
@@ -367,7 +367,7 @@
                 "open_issues": 5,
                 "owner": "pret",
                 "repo": "pokegold",
-                "stars": 742,
+                "stars": 743,
                 "topics": [
                   "disassembly",
                   "gameboy-color",
@@ -553,7 +553,7 @@
                 "open_issues": 146,
                 "owner": "Zelda64Recomp",
                 "repo": "Zelda64Recomp",
-                "stars": 7781,
+                "stars": 7785,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -570,11 +570,11 @@
                 "id": 247875738,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-24T22:09:32Z",
-                "open_issues": 75,
+                "last_commit": "2026-11-30T06:23:41Z",
+                "open_issues": 64,
                 "owner": "zeldaret",
                 "repo": "oot",
-                "stars": 5814,
+                "stars": 5817,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -595,7 +595,7 @@
                 "open_issues": 11,
                 "owner": "zeldaret",
                 "repo": "mm",
-                "stars": 1803,
+                "stars": 1805,
                 "topics": [
                   "decompilation"
                 ]
@@ -645,7 +645,7 @@
                 "open_issues": 37,
                 "owner": "n64decomp",
                 "repo": "mk64",
-                "stars": 1321,
+                "stars": 1323,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -798,7 +798,7 @@
                 "open_issues": 2,
                 "owner": "Kirby64Ret",
                 "repo": "kirby64",
-                "stars": 237,
+                "stars": 239,
                 "topics": [
                   "decomp"
                 ]
@@ -839,7 +839,7 @@
                 "language": "C",
                 "license": null,
                 "last_commit": "2026-11-29T20:32:58Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "zestydevy",
                 "repo": "dinosaur-planet",
                 "stars": 217,
@@ -957,7 +957,7 @@
                 "id": 749426781,
                 "language": "Assembly",
                 "license": null,
-                "last_commit": "2026-11-25T06:05:23Z",
+                "last_commit": "2026-12-01T01:42:34Z",
                 "open_issues": 0,
                 "owner": "LLONSIT",
                 "repo": "Wave-Race-64",
@@ -1095,7 +1095,7 @@
                 "open_issues": 5,
                 "owner": "k64ret",
                 "repo": "cv64",
-                "stars": 68,
+                "stars": 69,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -1181,7 +1181,7 @@
                 "id": 276809202,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-30T00:35:54Z",
+                "last_commit": "2026-12-01T02:46:24Z",
                 "open_issues": 2,
                 "owner": "jaytheham",
                 "repo": "body-harvest-decompilation",
@@ -1244,11 +1244,11 @@
                 "id": 690450023,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-30T00:06:30Z",
+                "last_commit": "2026-11-30T15:59:03Z",
                 "open_issues": 3,
                 "owner": "monde-lointain",
                 "repo": "mariogolf64",
-                "stars": 28,
+                "stars": 30,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -1404,7 +1404,7 @@
                 "open_issues": 0,
                 "owner": "TheGh0stShip",
                 "repo": "BattleTanx",
-                "stars": 10,
+                "stars": 11,
                 "topics": [
                   "100-percent",
                   "battletanx",
@@ -1541,11 +1541,11 @@
                 "id": 43677244,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-29T20:35:18Z",
+                "last_commit": "2026-11-30T21:14:21Z",
                 "open_issues": 83,
                 "owner": "pret",
                 "repo": "pokeemerald",
-                "stars": 3723,
+                "stars": 3730,
                 "topics": [
                   "c",
                   "decompilation",
@@ -1572,7 +1572,7 @@
                 "open_issues": 26,
                 "owner": "pret",
                 "repo": "pokefirered",
-                "stars": 1733,
+                "stars": 1735,
                 "topics": [
                   "c",
                   "decompilation",
@@ -1599,7 +1599,7 @@
                 "open_issues": 36,
                 "owner": "pret",
                 "repo": "pokeruby",
-                "stars": 1017,
+                "stars": 1018,
                 "topics": [
                   "c",
                   "decompilation",
@@ -1821,7 +1821,7 @@
                 "id": 204681042,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-09-12T21:37:48Z",
+                "last_commit": "2026-11-30T14:52:27Z",
                 "open_issues": 3,
                 "owner": "atasro2",
                 "repo": "pwaa1",
@@ -1863,7 +1863,7 @@
                 "id": 615716415,
                 "language": "Assembly",
                 "license": null,
-                "last_commit": "2026-11-29T13:07:23Z",
+                "last_commit": "2026-11-30T21:46:56Z",
                 "open_issues": 0,
                 "owner": "jellees",
                 "repo": "mlss",
@@ -1888,7 +1888,7 @@
                 "open_issues": 0,
                 "owner": "jellees",
                 "repo": "mksc",
-                "stars": 35,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2042,7 +2042,7 @@
                 "open_issues": 42,
                 "owner": "zeldaret",
                 "repo": "tp",
-                "stars": 2154,
+                "stars": 2155,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2063,7 +2063,7 @@
                 "open_issues": 4,
                 "owner": "ACreTeam",
                 "repo": "ac-decomp",
-                "stars": 1451,
+                "stars": 1453,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2084,7 +2084,7 @@
                 "open_issues": 184,
                 "owner": "zeldaret",
                 "repo": "tww",
-                "stars": 1187,
+                "stars": 1188,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2126,7 +2126,7 @@
                 "open_issues": 4,
                 "owner": "projectPiki",
                 "repo": "pikmin2",
-                "stars": 395,
+                "stars": 396,
                 "topics": [
                   "cpp",
                   "decompilation",
@@ -2152,7 +2152,7 @@
                 "open_issues": 5,
                 "owner": "doldecomp",
                 "repo": "sms",
-                "stars": 391,
+                "stars": 392,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2199,7 +2199,7 @@
                 "open_issues": 14,
                 "owner": "doldecomp",
                 "repo": "mkdd",
-                "stars": 222,
+                "stars": 224,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2220,7 +2220,7 @@
                 "open_issues": 9,
                 "owner": "bfbbdecomp",
                 "repo": "bfbb",
-                "stars": 197,
+                "stars": 198,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2241,7 +2241,7 @@
                 "open_issues": 0,
                 "owner": "doldecomp",
                 "repo": "ttyd",
-                "stars": 156,
+                "stars": 157,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2505,6 +2505,27 @@
             },
             {
               "node_type": "item",
+              "title": "Crash Tag Team Racing",
+              "description": "bluisblu/cttr",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Decompilation of Crash Tag Team Racing (US) for Gamecube",
+                "homepage": null,
+                "id": 1020193581,
+                "language": "C",
+                "license": "CC0-1.0",
+                "last_commit": "2026-10-15T17:19:49Z",
+                "open_issues": 0,
+                "owner": "bluisblu",
+                "repo": "cttr",
+                "stars": 19,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T01:58:26.116Z"
+            },
+            {
+              "node_type": "item",
               "title": "Piglet's Big Game",
               "description": "tgsm/pbg",
               "children": [],
@@ -2520,27 +2541,6 @@
                 "owner": "tgsm",
                 "repo": "pbg",
                 "stars": 19,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T01:58:26.116Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Crash Tag Team Racing",
-              "description": "bluisblu/cttr",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Decompilation of Crash Tag Team Racing (US) for Gamecube",
-                "homepage": null,
-                "id": 1020193581,
-                "language": "C",
-                "license": "CC0-1.0",
-                "last_commit": "2026-10-15T17:19:49Z",
-                "open_issues": 0,
-                "owner": "bluisblu",
-                "repo": "cttr",
-                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2628,7 +2628,7 @@
                 "language": "Assembly",
                 "license": null,
                 "last_commit": "2026-11-27T20:00:03Z",
-                "open_issues": 23,
+                "open_issues": 24,
                 "owner": "pret",
                 "repo": "pokeheartgold",
                 "stars": 772,
@@ -2655,7 +2655,7 @@
                 "language": "C",
                 "license": null,
                 "last_commit": "2026-11-29T00:42:51Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "pret",
                 "repo": "pokeplatinum",
                 "stars": 623,
@@ -2883,7 +2883,7 @@
                 "id": 1121357897,
                 "language": "C++",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-30T00:06:37Z",
+                "last_commit": "2026-12-01T03:47:48Z",
                 "open_issues": 0,
                 "owner": "Yanis002",
                 "repo": "st",
@@ -2936,7 +2936,7 @@
                 "open_issues": 42,
                 "owner": "zeldaret",
                 "repo": "tp",
-                "stars": 2154,
+                "stars": 2155,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2954,10 +2954,10 @@
                 "language": "C++",
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-23T19:21:51Z",
-                "open_issues": 1,
+                "open_issues": 0,
                 "owner": "SMGCommunity",
                 "repo": "Petari",
-                "stars": 1361,
+                "stars": 1363,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2978,7 +2978,7 @@
                 "open_issues": 31,
                 "owner": "snailspeed3",
                 "repo": "mkw",
-                "stars": 483,
+                "stars": 484,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -2996,10 +2996,10 @@
                 "language": "C++",
                 "license": "CC0-1.0",
                 "last_commit": "2026-10-20T02:56:23Z",
-                "open_issues": 25,
+                "open_issues": 26,
                 "owner": "zeldaret",
                 "repo": "ss",
-                "stars": 256,
+                "stars": 257,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -3046,7 +3046,7 @@
                 "open_issues": 10,
                 "owner": "doldecomp",
                 "repo": "ogws",
-                "stars": 190,
+                "stars": 193,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -3109,7 +3109,28 @@
                 "open_issues": 14,
                 "owner": "doldecomp",
                 "repo": "brawl",
-                "stars": 123,
+                "stars": 124,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T01:58:26.116Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Super Mario Galaxy 2",
+              "description": "SMGCommunity/Garigari",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Super Mario Galaxy 2 decompilation.",
+                "homepage": null,
+                "id": 898710925,
+                "language": "C",
+                "license": "CC0-1.0",
+                "last_commit": "2026-11-29T23:04:55Z",
+                "open_issues": 3,
+                "owner": "SMGCommunity",
+                "repo": "Garigari",
+                "stars": 108,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -3140,27 +3161,6 @@
                   "super-paper-mario",
                   "wii"
                 ]
-              },
-              "first_seen": "2026-08-29T01:58:26.116Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Super Mario Galaxy 2",
-              "description": "SMGCommunity/Garigari",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Super Mario Galaxy 2 decompilation.",
-                "homepage": null,
-                "id": 898710925,
-                "language": "C",
-                "license": "CC0-1.0",
-                "last_commit": "2026-11-29T23:04:55Z",
-                "open_issues": 3,
-                "owner": "SMGCommunity",
-                "repo": "Garigari",
-                "stars": 107,
-                "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
             },
@@ -3222,8 +3222,8 @@
                 "id": 889264714,
                 "language": "C",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-28T16:16:39Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T13:06:36Z",
+                "open_issues": 0,
                 "owner": "mariopartyrd",
                 "repo": "marioparty8",
                 "stars": 30,
@@ -3243,8 +3243,8 @@
                 "id": 992859343,
                 "language": "C++",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-23T21:41:34Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-30T21:18:52Z",
+                "open_issues": 2,
                 "owner": "pbr-ret",
                 "repo": "pbr-decomp",
                 "stars": 30,
@@ -3585,11 +3585,11 @@
                 "id": 288736599,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-11-29T18:39:38Z",
-                "open_issues": 22,
+                "last_commit": "2026-11-30T22:16:21Z",
+                "open_issues": 23,
                 "owner": "zeldaret",
                 "repo": "botw",
-                "stars": 2510,
+                "stars": 2514,
                 "topics": [
                   "breath-of-the-wild",
                   "clang",
@@ -3642,7 +3642,7 @@
                 "open_issues": 235,
                 "owner": "MonsterDruide1",
                 "repo": "OdysseyDecomp",
-                "stars": 522,
+                "stars": 523,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4095,7 +4095,7 @@
                 "open_issues": 235,
                 "owner": "hedge-dev",
                 "repo": "UnleashedRecomp",
-                "stars": 5440,
+                "stars": 5441,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4112,11 +4112,11 @@
                 "id": 1152398510,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-29T22:15:23Z",
+                "last_commit": "2026-11-30T19:57:06Z",
                 "open_issues": 29,
                 "owner": "zolaware",
                 "repo": "reblue",
-                "stars": 951,
+                "stars": 950,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4137,7 +4137,7 @@
                 "open_issues": 35,
                 "owner": "sal063",
                 "repo": "AC6_recomp",
-                "stars": 612,
+                "stars": 615,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4176,7 +4176,7 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-27T02:22:56Z",
-                "open_issues": 5,
+                "open_issues": 4,
                 "owner": "masterspike52",
                 "repo": "reNut",
                 "stars": 250,
@@ -4555,7 +4555,7 @@
                 "open_issues": 73,
                 "owner": "k4zmu2a",
                 "repo": "SpaceCadetPinball",
-                "stars": 4815,
+                "stars": 4816,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4576,7 +4576,7 @@
                 "open_issues": 4,
                 "owner": "isledecomp",
                 "repo": "isle",
-                "stars": 3507,
+                "stars": 3508,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4594,10 +4594,10 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-29T22:36:20Z",
-                "open_issues": 193,
+                "open_issues": 216,
                 "owner": "gta-reversed",
                 "repo": "gta-reversed",
-                "stars": 1415,
+                "stars": 1424,
                 "topics": [
                   "bug-fix",
                   "bug-fixing",
@@ -4629,7 +4629,7 @@
                 "open_issues": 4,
                 "owner": "nmlgc",
                 "repo": "ReC98",
-                "stars": 890,
+                "stars": 891,
                 "topics": [
                   "anime",
                   "borland",
@@ -4659,7 +4659,7 @@
                 "open_issues": 1,
                 "owner": "alula",
                 "repo": "CircleShootApp",
-                "stars": 106,
+                "stars": 107,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4680,7 +4680,7 @@
                 "open_issues": 0,
                 "owner": "femloy",
                 "repo": "OpenTower",
-                "stars": 91,
+                "stars": 92,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4697,11 +4697,11 @@
                 "id": 1389107270,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T21:04:20Z",
+                "last_commit": "2026-12-01T07:55:08Z",
                 "open_issues": 11,
                 "owner": "psi29a",
                 "repo": "d2decomped",
-                "stars": 87,
+                "stars": 91,
                 "topics": []
               },
               "first_seen": "2026-11-14T22:51:04.412Z"
@@ -4948,7 +4948,7 @@
                 "open_issues": 16,
                 "owner": "RSDKModding",
                 "repo": "RSDKv4-Decompilation",
-                "stars": 1169,
+                "stars": 1170,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -4969,7 +4969,7 @@
                 "open_issues": 7,
                 "owner": "RSDKModding",
                 "repo": "RSDKv3-Decompilation",
-                "stars": 727,
+                "stars": 729,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -5034,7 +5034,7 @@
                 "open_issues": 0,
                 "owner": "fr3dsp",
                 "repo": "FlappyBird-Decomp",
-                "stars": 4,
+                "stars": 5,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:58:26.116Z"
@@ -5081,8 +5081,8 @@
                     "id": 127684759,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-30T00:14:12Z",
-                    "open_issues": 35,
+                    "last_commit": "2026-11-30T19:10:58Z",
+                    "open_issues": 34,
                     "owner": "diasurgical",
                     "repo": "devilution",
                     "stars": 9015,
@@ -5132,7 +5132,7 @@
                     "open_issues": 40,
                     "owner": "OpenDriver2",
                     "repo": "REDRIVER2",
-                    "stars": 1475,
+                    "stars": 1476,
                     "topics": [
                       "decompilation",
                       "decompile",
@@ -5161,10 +5161,10 @@
                     "language": "C",
                     "license": "AGPL-3.0",
                     "last_commit": "2026-11-25T23:05:57Z",
-                    "open_issues": 18,
+                    "open_issues": 19,
                     "owner": "Xeeynamo",
                     "repo": "sotn-decomp",
-                    "stars": 1256,
+                    "stars": 1257,
                     "topics": [
                       "decompilation",
                       "game"
@@ -5216,7 +5216,7 @@
                     "open_issues": 162,
                     "owner": "LostArtefacts",
                     "repo": "TRX",
-                    "stars": 1049,
+                    "stars": 1050,
                     "topics": [
                       "game",
                       "game-modding",
@@ -5242,7 +5242,7 @@
                     "open_issues": 9,
                     "owner": "shdecompilations",
                     "repo": "silent-hill-decomp",
-                    "stars": 976,
+                    "stars": 977,
                     "topics": [
                       "decompilation",
                       "konami",
@@ -5267,7 +5267,7 @@
                     "open_issues": 12,
                     "owner": "RSDKModding",
                     "repo": "Sonic-Mania-Decompilation",
-                    "stars": 846,
+                    "stars": 847,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
@@ -5284,11 +5284,11 @@
                     "id": 680872129,
                     "language": "C++",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-29T21:37:56Z",
+                    "last_commit": "2026-11-30T11:19:57Z",
                     "open_issues": 11,
                     "owner": "GensokyoClub",
                     "repo": "th06",
-                    "stars": 637,
+                    "stars": 640,
                     "topics": [
                       "anime",
                       "decompilation",
@@ -5311,11 +5311,11 @@
                     "id": 401141707,
                     "language": "Java",
                     "license": null,
-                    "last_commit": "2026-11-27T02:52:37Z",
+                    "last_commit": "2026-12-01T02:05:25Z",
                     "open_issues": 192,
                     "owner": "Legend-of-Dragoon-Modding",
                     "repo": "Severed-Chains",
-                    "stars": 598,
+                    "stars": 599,
                     "topics": [
                       "java",
                       "reverse-engineering"
@@ -5435,7 +5435,7 @@
                     "open_issues": 13,
                     "owner": "OpenBiohazard2",
                     "repo": "OpenBiohazard2",
-                    "stars": 303,
+                    "stars": 304,
                     "topics": [
                       "go",
                       "resident-evil",
@@ -5588,10 +5588,10 @@
                     "language": "Assembly",
                     "license": null,
                     "last_commit": "2026-11-17T05:43:24Z",
-                    "open_issues": 14,
+                    "open_issues": 15,
                     "owner": "FireEmblemUniverse",
                     "repo": "fireemblem8u",
-                    "stars": 240,
+                    "stars": 241,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
@@ -5612,7 +5612,7 @@
                     "open_issues": 1,
                     "owner": "punpckhdq",
                     "repo": "halo",
-                    "stars": 214,
+                    "stars": 215,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
@@ -5633,7 +5633,7 @@
                     "open_issues": 7,
                     "owner": "parappadev",
                     "repo": "parappa2",
-                    "stars": 211,
+                    "stars": 212,
                     "topics": [
                       "decomp",
                       "decompilation",
@@ -5679,11 +5679,11 @@
                     "id": 958831889,
                     "language": "C",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-29T20:40:52Z",
+                    "last_commit": "2026-12-01T05:58:43Z",
                     "open_issues": 3,
                     "owner": "ser-pounce",
                     "repo": "rood-reverse",
-                    "stars": 197,
+                    "stars": 198,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
@@ -5728,7 +5728,7 @@
                     "id": 882546688,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T09:32:03Z",
+                    "last_commit": "2026-12-01T04:42:22Z",
                     "open_issues": 1,
                     "owner": "yaz0r",
                     "repo": "Azel",
@@ -5774,8 +5774,8 @@
                     "id": 988623093,
                     "language": "C++",
                     "license": null,
-                    "last_commit": "2026-11-29T23:12:54Z",
-                    "open_issues": 55,
+                    "last_commit": "2026-12-01T05:44:14Z",
+                    "open_issues": 52,
                     "owner": "opentestdriveunlimited",
                     "repo": "OpenTestDriveUnlimited",
                     "stars": 185,
@@ -5804,11 +5804,11 @@
                     "id": 1126466912,
                     "language": "C",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T23:11:04Z",
-                    "open_issues": 12,
+                    "last_commit": "2026-12-01T04:29:12Z",
+                    "open_issues": 14,
                     "owner": "dreamingmoths",
                     "repo": "memory-of-alessa",
-                    "stars": 180,
+                    "stars": 181,
                     "topics": [
                       "decompilation",
                       "reverse-engineering",
@@ -5833,7 +5833,7 @@
                     "open_issues": 22,
                     "owner": "metroidret",
                     "repo": "mzm",
-                    "stars": 165,
+                    "stars": 166,
                     "topics": [
                       "decompilation",
                       "metroid"
@@ -5857,7 +5857,7 @@
                     "open_issues": 2,
                     "owner": "Fantaskink",
                     "repo": "SOTC",
-                    "stars": 159,
+                    "stars": 160,
                     "topics": [
                       "decompilation",
                       "mips",
@@ -5966,12 +5966,33 @@
                     "open_issues": 21,
                     "owner": "krystalgamer",
                     "repo": "spidey-decomp",
-                    "stars": 141,
+                    "stars": 144,
                     "topics": [
                       "decomp",
                       "decompilation",
                       "spider-man"
                     ]
+                  },
+                  "first_seen": "2026-08-29T01:58:26.116Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Dark Cloud",
+                  "description": "TheMoonPeople/Chronicle",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "DCDecomp is a work-in-progress decompilation project for Dark Cloud for the PlayStation 2.",
+                    "homepage": "https://themoonpeople.github.io/Chronicle/",
+                    "id": 628511134,
+                    "language": "C++",
+                    "license": null,
+                    "last_commit": "2026-10-28T08:19:44Z",
+                    "open_issues": 35,
+                    "owner": "TheMoonPeople",
+                    "repo": "Chronicle",
+                    "stars": 140,
+                    "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
                 },
@@ -5998,27 +6019,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "Dark Cloud",
-                  "description": "TheMoonPeople/Chronicle",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "DCDecomp is a work-in-progress decompilation project for Dark Cloud for the PlayStation 2.",
-                    "homepage": "https://themoonpeople.github.io/Chronicle/",
-                    "id": 628511134,
-                    "language": "C++",
-                    "license": null,
-                    "last_commit": "2026-10-28T08:19:44Z",
-                    "open_issues": 33,
-                    "owner": "TheMoonPeople",
-                    "repo": "Chronicle",
-                    "stars": 139,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-29T01:58:26.116Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Black and White",
                   "description": "openblack/bw1-decomp",
                   "children": [],
@@ -6029,8 +6029,8 @@
                     "id": 501673936,
                     "language": "C++",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-29T21:55:20Z",
-                    "open_issues": 28,
+                    "last_commit": "2026-11-30T19:50:19Z",
+                    "open_issues": 24,
                     "owner": "openblack",
                     "repo": "bw1-decomp",
                     "stars": 138,
@@ -6146,7 +6146,7 @@
                     "id": 524925868,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-22T17:51:25Z",
+                    "last_commit": "2026-11-30T16:18:23Z",
                     "open_issues": 2,
                     "owner": "InfiniteC0re",
                     "repo": "OpenBarnyard",
@@ -6193,7 +6193,7 @@
                     "id": 731355729,
                     "language": "C",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T00:42:08Z",
+                    "last_commit": "2026-11-30T10:17:54Z",
                     "open_issues": 0,
                     "owner": "fmil95",
                     "repo": "soul-re",
@@ -6235,11 +6235,11 @@
                     "id": 676657519,
                     "language": "C",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T22:20:50Z",
-                    "open_issues": 7,
+                    "last_commit": "2026-12-01T03:22:28Z",
+                    "open_issues": 6,
                     "owner": "metroidret",
                     "repo": "mf",
-                    "stars": 84,
+                    "stars": 85,
                     "topics": [
                       "decompilation",
                       "metroid"
@@ -6329,11 +6329,11 @@
                     "id": 938934394,
                     "language": "C++",
                     "license": null,
-                    "last_commit": "2026-11-21T16:50:38Z",
+                    "last_commit": "2026-12-01T07:31:34Z",
                     "open_issues": 0,
                     "owner": "Marvisak",
                     "repo": "mafia-re",
-                    "stars": 73,
+                    "stars": 74,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
@@ -6609,7 +6609,7 @@
                     "id": 1064409041,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-11-29T19:52:00Z",
+                    "last_commit": "2026-11-30T22:14:33Z",
                     "open_issues": 2,
                     "owner": "2Tie",
                     "repo": "mh1j",
@@ -6965,8 +6965,8 @@
                     "id": 853599652,
                     "language": "C",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-26T08:06:28Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-11-30T12:22:34Z",
+                    "open_issues": 3,
                     "owner": "sozud",
                     "repo": "mmx4",
                     "stars": 41,
@@ -7040,8 +7040,8 @@
                     "id": 648166877,
                     "language": "Assembly",
                     "license": null,
-                    "last_commit": "2026-11-29T12:22:36Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-11-30T07:59:43Z",
+                    "open_issues": 1,
                     "owner": "MokhaLeee",
                     "repo": "FireEmblem7J",
                     "stars": 39,
@@ -7111,7 +7111,7 @@
                     "language": "C",
                     "license": "CC0-1.0",
                     "last_commit": "2026-10-30T16:52:23Z",
-                    "open_issues": 1,
+                    "open_issues": 2,
                     "owner": "Yotona",
                     "repo": "twewy",
                     "stars": 38,
@@ -7184,6 +7184,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "Nocturne",
+                  "description": "NearlyTRex/NocturneDecomp",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Nocturne Engine Decompilation - Covering Nocturne and its sibling Blair Witch games",
+                    "homepage": null,
+                    "id": 1086792509,
+                    "language": "Assembly",
+                    "license": "NOASSERTION",
+                    "last_commit": "2026-12-01T06:26:56Z",
+                    "open_issues": 4,
+                    "owner": "NearlyTRex",
+                    "repo": "NocturneDecomp",
+                    "stars": 35,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-29T01:58:26.116Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Gauntlet Legends",
                   "description": "Drahsid/gauntlet-legends",
                   "children": [],
@@ -7205,27 +7226,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "Nocturne",
-                  "description": "NearlyTRex/NocturneDecomp",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Nocturne Engine Decompilation - Covering Nocturne and its sibling Blair Witch games",
-                    "homepage": null,
-                    "id": 1086792509,
-                    "language": "Assembly",
-                    "license": "NOASSERTION",
-                    "last_commit": "2026-11-29T20:07:54Z",
-                    "open_issues": 4,
-                    "owner": "NearlyTRex",
-                    "repo": "NocturneDecomp",
-                    "stars": 34,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-29T01:58:26.116Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Mario Party 7",
                   "description": "mariopartyrd/marioparty7",
                   "children": [],
@@ -7240,6 +7240,27 @@
                     "open_issues": 2,
                     "owner": "mariopartyrd",
                     "repo": "marioparty7",
+                    "stars": 33,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-29T01:58:26.116Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Castlevania: Aria of Sorrow",
+                  "description": "testyourmine/cvaos",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Castlevania: Aria of Sorrow Decompilation",
+                    "homepage": null,
+                    "id": 1038312830,
+                    "language": "Assembly",
+                    "license": "MIT",
+                    "last_commit": "2026-08-02T03:01:52Z",
+                    "open_issues": 1,
+                    "owner": "testyourmine",
+                    "repo": "cvaos",
                     "stars": 33,
                     "topics": []
                   },
@@ -7309,27 +7330,6 @@
                       "lzma",
                       "n64"
                     ]
-                  },
-                  "first_seen": "2026-08-29T01:58:26.116Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Castlevania: Aria of Sorrow",
-                  "description": "testyourmine/cvaos",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Castlevania: Aria of Sorrow Decompilation",
-                    "homepage": null,
-                    "id": 1038312830,
-                    "language": "Assembly",
-                    "license": "MIT",
-                    "last_commit": "2026-08-02T03:01:52Z",
-                    "open_issues": 1,
-                    "owner": "testyourmine",
-                    "repo": "cvaos",
-                    "stars": 32,
-                    "topics": []
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
                 },
@@ -8207,7 +8207,7 @@
                     "id": 895301718,
                     "language": "C++",
                     "license": null,
-                    "last_commit": "2026-11-27T18:19:25Z",
+                    "last_commit": "2026-12-01T01:16:36Z",
                     "open_issues": 15,
                     "owner": "Eebit",
                     "repo": "fe11-us",
@@ -8327,6 +8327,30 @@
                       "bravefrontier",
                       "cocos2d",
                       "decompilation"
+                    ]
+                  },
+                  "first_seen": "2026-08-29T01:58:26.116Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Diamond Rush",
+                  "description": "palaceswitcher/Diamond-Rush-Decomp",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Decompilation of Diamond Rush",
+                    "homepage": null,
+                    "id": 967650175,
+                    "language": "Java",
+                    "license": null,
+                    "last_commit": "2026-11-16T22:33:07Z",
+                    "open_issues": 1,
+                    "owner": "palaceswitcher",
+                    "repo": "Diamond-Rush-Decomp",
+                    "stars": 17,
+                    "topics": [
+                      "decompilation",
+                      "j2me"
                     ]
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
@@ -8454,30 +8478,6 @@
                     "repo": "BTD5-Decomp",
                     "stars": 16,
                     "topics": []
-                  },
-                  "first_seen": "2026-08-29T01:58:26.116Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Diamond Rush",
-                  "description": "palaceswitcher/Diamond-Rush-Decomp",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Decompilation of Diamond Rush",
-                    "homepage": null,
-                    "id": 967650175,
-                    "language": "Java",
-                    "license": null,
-                    "last_commit": "2026-11-16T22:33:07Z",
-                    "open_issues": 1,
-                    "owner": "palaceswitcher",
-                    "repo": "Diamond-Rush-Decomp",
-                    "stars": 16,
-                    "topics": [
-                      "decompilation",
-                      "j2me"
-                    ]
                   },
                   "first_seen": "2026-08-29T01:58:26.116Z"
                 },
@@ -9667,7 +9667,7 @@
                     "id": 818452305,
                     "language": "C",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-30T00:35:25Z",
+                    "last_commit": "2026-12-01T08:30:57Z",
                     "open_issues": 1,
                     "owner": "NancySadkov",
                     "repo": "dest",
@@ -10746,7 +10746,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:03:33.998Z",
+    "last_updated": "2026-12-01T08:49:16.791Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
@@ -10758,7 +10758,7 @@
       "open_issues": 7,
       "owner": "CharlotteCross1998",
       "repo": "awesome-game-decompilations",
-      "stars": 874,
+      "stars": 876,
       "topics": [
         "awesome",
         "awesome-list",
